@@ -10,14 +10,15 @@ Carga horária: 32hrs
 * Tipos de compartilhamento
 * Xamarin iOS
 * Xamarin Android
+    * Compartilhamento de backend
+    * Compartilhamento de UI
 * Xamarin Forms  
     * Projeto Shared 
     ![Shared Projects](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/Images/ConceptualArchitecture.png)
     * Projeto Portable 
     ![Portable Class Library](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/introduction_to_portable_class_libraries/Images/image1.png)  
     * .NET Standard
-    * Compartilhamento de backend
-    * Compartilhamento de UI
+
 
 https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/  
 https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/  
