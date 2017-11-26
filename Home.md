@@ -8,6 +8,9 @@ Carga horária: 32hrs
 ![](https://www.xamarin.com/content/images/pages/platform/code-sharing@2x.png)
 * Xamarin é nativo?
 * Tipos de compartilhamento
+* Xamarin iOS
+* Xamarin Android
+* Xamarin Forms  
     * Projeto Shared 
     ![Shared Projects](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/Images/ConceptualArchitecture.png)
     * Projeto Portable 
@@ -15,9 +18,7 @@ Carga horária: 32hrs
     * .NET Standard
     * Compartilhamento de backend
     * Compartilhamento de UI
-* Xamarin iOS
-* Xamarin Android
-* Xamarin Forms  
+
 https://developer.xamarin.com/guides/cross-platform/application_fundamentals/code-sharing/  
 https://developer.xamarin.com/guides/cross-platform/application_fundamentals/pcl/  
 https://developer.xamarin.com/guides/cross-platform/application_fundamentals/net-standard/
